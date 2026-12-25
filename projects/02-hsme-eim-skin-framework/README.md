@@ -5,7 +5,7 @@
 - **Version:** 29.0 (Working manuscript)
 - **Status:** Expanded working manuscript; evidence search and reference verification in progress
 - **Pages:** 176
-- **PDF:** *(Add full PDF file to this folder)*
+- **PDF:** [HSME_EIM_Integrative_Critical_Review.pdf](HSME_EIM_Integrative_Critical_Review.pdf)
 
 ## Overview
 
