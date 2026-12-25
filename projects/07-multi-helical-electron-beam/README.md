@@ -5,7 +5,7 @@
 - **Date:** 21 December 2026
 - **Status:** Conceptual framework emphasizing complete energy accounting, simulation, and staged validation
 - **Pages:** 10
-- **PDF:** *(Add full PDF file to this folder)*
+- **PDF:** [Multi_Helical_Electron_Beam.pdf](Multi_Helical_Electron_Beam.pdf)
 
 ## Overview
 
