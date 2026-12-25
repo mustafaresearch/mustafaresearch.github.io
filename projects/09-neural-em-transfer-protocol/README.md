@@ -5,7 +5,7 @@
 - **Year:** 2026
 - **Status:** **Proposed — not yet conducted.** No animal data collected and no experimental results reported.
 - **Pages:** 11
-- **PDF:** *(Add full PDF file to this folder)*
+- **PDF:** [Neural_EM_Transfer_Protocol.pdf](Neural_EM_Transfer_Protocol.pdf)
 
 ## Overview
 
