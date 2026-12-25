@@ -5,7 +5,7 @@
 - **Year:** 2026
 - **Status:** Preliminary design proposal; not a flight-qualified plant
 - **Pages:** 17
-- **PDF:** *(Add full PDF file to this folder)*
+- **PDF:** [Space_ISRU_Biorefinery.pdf](Space_ISRU_Biorefinery.pdf)
 
 ## Overview
 
