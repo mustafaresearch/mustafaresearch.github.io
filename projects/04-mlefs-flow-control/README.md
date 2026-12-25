@@ -4,7 +4,7 @@
 - **Category:** Scientific Project — Conceptual Design, Mathematical Framework & Validation Plan
 - **Status:** Literature-based conceptual design; no original CFD simulation or physical experiment performed yet
 - **Pages:** 14
-- **PDF:** *(Add full PDF file to this folder)*
+- **PDF:** [MLEFS_Flow_Control.pdf](MLEFS_Flow_Control.pdf)
 
 ## Overview
 
