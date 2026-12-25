@@ -4,7 +4,7 @@
 - **Category:** Scientific Project — Theoretical / Critical Narrative Review
 - **Status:** Working manuscript (not a systematic review; no PRISMA workflow completed)
 - **Pages:** 18
-- **PDF:** *(Add full PDF file to this folder)*
+- **PDF:** [AI_Genetic_Engineering_Review.pdf](AI_Genetic_Engineering_Review.pdf)
 
 ## Overview
 
