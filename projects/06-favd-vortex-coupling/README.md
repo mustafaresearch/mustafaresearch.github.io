@@ -5,7 +5,7 @@
 - **Date:** December 2026
 - **Status:** Proposed laboratory-scale fluid-dynamics programme; no completed experiments or hurricane-control claims
 - **Pages:** 12
-- **PDF:** *(Add full PDF file to this folder)*
+- **PDF:** [FAVD_Vortex_Coupling.pdf](FAVD_Vortex_Coupling.pdf)
 
 ## Overview
 
