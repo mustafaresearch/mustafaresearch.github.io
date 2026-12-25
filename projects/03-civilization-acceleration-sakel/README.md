@@ -5,7 +5,7 @@
 - **Category:** Scientific Project — Analytical & Quantitative Framework
 - **Status:** Volume I of a larger 40-chapter research architecture; future scenarios through 2126 are conditional hypotheses, not deterministic forecasts
 - **Pages:** 25
-- **PDF:** *(Add full PDF file to this folder)*
+- **PDF:** [Human_Civilization_Acceleration_Vol_I.pdf](Human_Civilization_Acceleration_Vol_I.pdf)
 
 ## Overview
 
