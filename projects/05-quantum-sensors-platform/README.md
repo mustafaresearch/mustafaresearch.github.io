@@ -4,7 +4,7 @@
 - **Category:** Scientific Project — Theoretical Framework, Quantitative Design Study & Experimental Validation Protocol
 - **Status:** Conceptual research and experimental-methods proposal; no experimental results claimed
 - **Pages:** 17
-- **PDF:** *(Add full PDF file to this folder)*
+- **PDF:** [Quantum_Sensors_Platform.pdf](Quantum_Sensors_Platform.pdf)
 
 ## Overview
 
